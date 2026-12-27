@@ -16,6 +16,7 @@ Free online network diagnostic and security tools.
 - [SSL Checker](https://nettool1.com/tools/ssl-checker/) - Verify SSL certificates
 - [IP Blacklist Check](https://nettool1.com/tools/ip-blacklist-checker/) - Check IP reputation
 - [HTTP Headers](https://nettool1.com/tools/http-headers/) - Inspect HTTP headers
+- [WireGuard Config Checker](https://www.vpnsmith.com/en/tools/wireguard-config-checker) - Check a WireGuard configuration for common errors before deployment.
 
 ## Web Analysis
 - [Source Code Viewer](https://dl-kit.com/tools/source-code-viewer/) - View page source
